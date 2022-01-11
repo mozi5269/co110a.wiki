@@ -1,3 +1,10 @@
-1. nand2tetris作業
-1. 補充教材學習報告
-1. 平時小作業
+week1
+week2
+week3
+week4
+week5
+week6
+week7
+week8
+week9
+week10
