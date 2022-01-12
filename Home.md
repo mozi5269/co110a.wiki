@@ -1,3 +1,4 @@
+#  [`all`](https://github.com/mozi5269/co110a/tree/master/HW)
 ##  [`week1`](https://github.com/mozi5269/co110a/blob/master/week1.md)
 ##  [`week2`](https://github.com/mozi5269/co110a/blob/master/week2.md)
 ##  [`week3`](https://github.com/mozi5269/co110a/blob/master/week3.md)
@@ -7,4 +8,3 @@
 ##  [`week7`](https://github.com/mozi5269/co110a/blob/master/week7.md)
 ##  [`week8`](https://github.com/mozi5269/co110a/blob/master/week8.md)
 ##  [`week9`](https://github.com/mozi5269/co110a/blob/master/week9.md)
-#  [`all`](https://github.com/mozi5269/co110a/tree/master/HW)
