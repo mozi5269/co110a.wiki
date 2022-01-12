@@ -1,4 +1,3 @@
-#  [`all`](https://github.com/mozi5269/co110a/tree/master/HW)
 ##  [`week1`](https://github.com/mozi5269/co110a/blob/master/week1.md)
 ##  [`week2`](https://github.com/mozi5269/co110a/blob/master/week2.md)
 ##  [`week3`](https://github.com/mozi5269/co110a/blob/master/week3.md)
