@@ -1,4 +1,4 @@
-## 不是原創全是複製蔡宗霖同學的
+## 不是原創，全是複製同學的
  [Week1](https://github.com/mozi5269/co110a/blob/master/week1.md)
 
   [Week2](https://github.com/mozi5269/co110a/blob/master/week2.md)
